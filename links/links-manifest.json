@@ -1,23 +1,24 @@
 {
   "schema": 1,
-  "version": "2026.12.07.1327",
-  "generated_at": "2026-12-07T13:27:06Z",
-  "domain_count": 395292,
-  "url_count": 150634,
+  "version": "2026.12.08.1406",
+  "generated_at": "2026-12-08T14:06:42Z",
+  "domain_count": 524195,
+  "url_count": 178133,
   "sources": [
     "URLhaus (malware-filter mirror, CC0)",
-    "Phishing.Database (MIT)"
+    "Phishing.Database (MIT)",
+    "CERT Polska warning list"
   ],
   "files": [
     {
       "name": "link-domains.bin",
-      "size": 3162346,
-      "sha256": "8b534457e35b15ab53bac0fe015caeca72e4a9411390de30ea8bc629b8efe632"
+      "size": 4193570,
+      "sha256": "4b64dab6d443701b576c7ac588082220abb0b252e01f51fadf37f55712520464"
     },
     {
       "name": "link-urls.bin",
-      "size": 1205082,
-      "sha256": "6fc9e52e4cebc6dcab15537c554816609de0f2aadfc0fc2e2aef3687ba32ee42"
+      "size": 1425074,
+      "sha256": "1473bc0d50ef93daf3da737f4e972d9996f4a5feddbd5919b85adddb58adbab4"
     }
   ]
 }
