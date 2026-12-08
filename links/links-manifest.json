@@ -1,24 +1,26 @@
 {
   "schema": 1,
-  "version": "2026.12.08.1427",
-  "generated_at": "2026-12-08T14:27:08Z",
-  "domain_count": 524237,
-  "url_count": 178133,
+  "version": "2026.12.08.1521",
+  "generated_at": "2026-12-08T15:21:16Z",
+  "domain_count": 547841,
+  "url_count": 179533,
   "sources": [
     "URLhaus (malware-filter mirror, CC0)",
     "Phishing.Database (MIT)",
-    "CERT Polska warning list"
+    "CERT Polska warning list",
+    "Infoblox threat-intelligence (CC BY 4.0)",
+    "TweetFeed (CC0)"
   ],
   "files": [
     {
       "name": "link-domains.bin",
-      "size": 4193906,
-      "sha256": "dc427aa6803fee4a8708e29801d22ae26a52122081e4a2de616395b82e60e6c0"
+      "size": 4382738,
+      "sha256": "121df02272253b15e515e9f677943f4eced8a448ae144f29b4e91a4a57993ba2"
     },
     {
       "name": "link-urls.bin",
-      "size": 1425074,
-      "sha256": "1473bc0d50ef93daf3da737f4e972d9996f4a5feddbd5919b85adddb58adbab4"
+      "size": 1436274,
+      "sha256": "9a9a4bebe9f379f925569f8f695cd0d14fe6a68853f885beaa6bb45249ff51ed"
     }
   ]
 }
