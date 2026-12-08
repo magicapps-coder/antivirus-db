@@ -1,5 +1,5 @@
 {
-  "version": "2026.10.24",
+  "version": "2026.12.08",
   "description": "Packages never reported as threats (known false positives, OEM/system components). Hidden from users. Applied only when the app is a system app or was installed from a trusted store, so sideloaded clones with the same package name are still scanned.",
   "list": [
     "androidx.test.orchestrator",

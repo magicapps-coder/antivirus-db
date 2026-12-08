@@ -1,26 +1,20 @@
 # antivirus-db
 
-Malware signature and malicious-link databases.
+Malware signature and malicious-link databases, updated automatically.
 
-## Signature databases (GitHub Releases)
+## Signature databases (Releases)
 
 - Each release tag is a date (`2026.11.02`) and contains `manifest.json` and three Bloom-filter files:
-  `sig-md5.bin`, `sig-sha1.bin`, `sig-sha256.bin`.
-- The app downloads `https://github.com/magicapps-coder/antivirus-db/releases/latest/download/manifest.json`
-  and then the files listed in it (each checked by size and SHA-256).
-- The databases are built and published by a separate private repository (daily); this repository only holds the
-  data the app downloads.
+  `sig-md5.bin`, `sig-sha1.bin`, `sig-sha256.bin`. The manifest lists every file with its size and SHA-256.
+- `releases/latest` is always the newest signature database. Older releases are kept.
 
 ## Link database (`links/`)
 
-- `links/link-domains.bin`, `links/link-urls.bin`, `links/links-manifest.json`: dangerous sites and links for Web
-  protection and Link check, built daily from URLhaus (malware-filter mirror, CC0) and
-  Phishing.Database (MIT).
-- The app reads `https://raw.githubusercontent.com/magicapps-coder/antivirus-db/main/links/`.
+- `links/link-domains.bin`, `links/link-urls.bin`, `links/links-manifest.json`: dangerous sites and links,
+  built from URLhaus (malware-filter mirror, CC0) and Phishing.Database (MIT).
+- Every changed link database is also published as a release `links-<version>` (not marked latest).
 
-## History
+## Other files
 
+- `safe_packages.json`: package names and prefixes that are known to be safe.
 - [HISTORY.md](HISTORY.md): every published database with its date, version, size and a download link, newest first.
-- Signature releases are never deleted. Every changed link database is also published as a release `links-<version>`
-  (not marked "latest", so `releases/latest` always stays the newest signature database).
-- The app always takes the newest: signatures from `releases/latest`, links from `links/` on `main`.
