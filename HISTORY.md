@@ -5,6 +5,7 @@ signatures from `releases/latest`, links from `links/` on `main`. Older versions
 
 | Date (UTC) | Database | Version | Entries | Data generated | Download |
 |---|---|---|---|---|---|
+| 2026-12-22 10:33 | signatures | `2026.12.22` | 3 Bloom filters | 2026-12-22T10:33:33Z | [2026.12.22](https://github.com/magicapps-coder/antivirus-db/releases/tag/2026.12.22) |
 | 2026-12-21 10:56 | signatures | `2026.12.21` | 3 Bloom filters | 2026-12-21T10:56:39Z | [2026.12.21](https://github.com/magicapps-coder/antivirus-db/releases/tag/2026.12.21) |
 | 2026-12-21 10:35 | links | `2026.12.21.1035` | 548,569 sites, 257,917 links | 2026-12-21T10:35:12Z | [links-2026.12.21.1035](https://github.com/magicapps-coder/antivirus-db/releases/tag/links-2026.12.21.1035) |
 | 2026-12-20 09:23 | links | `2026.12.20.0923` | 548,530 sites, 251,044 links | 2026-12-20T09:23:53Z | [links-2026.12.20.0923](https://github.com/magicapps-coder/antivirus-db/releases/tag/links-2026.12.20.0923) |
