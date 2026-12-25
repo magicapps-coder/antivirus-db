@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2026.12.25.0748",
-  "generated_at": "2026-12-25T07:48:16Z",
-  "domain_count": 547823,
+  "version": "2026.12.25.1033",
+  "generated_at": "2026-12-25T10:33:12Z",
+  "domain_count": 547757,
   "url_count": 307666,
   "sources": [
     "URLhaus (malware-filter mirror, CC0)",
@@ -14,8 +14,8 @@
   "files": [
     {
       "name": "link-domains.bin",
-      "size": 4382594,
-      "sha256": "354689058002445401d676f743508a60833a447e39f50e7d252d73fc2ec182c8"
+      "size": 4382066,
+      "sha256": "40664105d3374572accb92b54e4c7623a52519015fc6b2d83729de03cce23659"
     },
     {
       "name": "link-urls.bin",
