@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "2026.12.31.1056",
-  "generated_at": "2026-12-31T10:56:05Z",
-  "domain_count": 547393,
-  "url_count": 388289,
+  "version": "2027.01.01.1105",
+  "generated_at": "2027-01-01T11:05:11Z",
+  "domain_count": 547139,
+  "url_count": 392466,
   "sources": [
     "URLhaus (malware-filter mirror, CC0)",
     "Phishing.Database (MIT)",
@@ -14,13 +14,13 @@
   "files": [
     {
       "name": "link-domains.bin",
-      "size": 4379154,
-      "sha256": "39071bbf8b3c5216ba92557816f7dc765d35490158e833a23aeeb73ecfa24143"
+      "size": 4377122,
+      "sha256": "8a70b6aa07c6a01cb830b95e91e9b94c6ae5db99802dd61f288c28961a2ba536"
     },
     {
       "name": "link-urls.bin",
-      "size": 3106322,
-      "sha256": "ef1a776f8e694703b97bbe07896476bbcf3b37b472325710077d902c4ffdd67d"
+      "size": 3139738,
+      "sha256": "34e9668c28826185d06f0bbac0989e3d697331f0ef0445cdc04414a1ebfbf817"
     }
   ]
 }
